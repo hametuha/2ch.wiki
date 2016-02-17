@@ -1,3 +1,11 @@
+There are several contribution for OSS!
+
+- Star or rate this.
+- Write code.
+- Make issue.
+- Donation(unfortunately, we Japanese have no regal online method for donation).
+- Review.
+
 ## How to send Pull Request
 
 Any tagged master branch is production release.

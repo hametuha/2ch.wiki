@@ -1,10 +1,11 @@
-# 開発メモ
+This is a document for WordPress plugin [2ch](https://github.com/hametuha/2ch).
 
-## 基本機能
+To hack this plugin, see these wiki pages.
 
-- 誰でもコメントできる
-- 誰でもスレッドが立てられる
+- API Reference
+- Customization
+- Template Tags
 
-- 投稿タイプはこちらで強制的に作成する？
-- もしくは、別のを利用する？
+If you have feature request of find bugs, make issue or send PR.
 
+Feel free to ask me via [twitter](http://twitter.com/takahashifumiki).
