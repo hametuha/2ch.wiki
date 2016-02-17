@@ -78,7 +78,7 @@ jQuery(document).ready(function($){
     // Tell it alternative exists.
     NichanVars.callback = true;
     // And observe form message!
-    $('.nichan-thread').on('message.nichan', function(event, message, status){
+    $(document).on('message.nichan', function(event, message, status, $form){
       // status could be 'success' or 'error'.
       $.notify(message, status);
     });
